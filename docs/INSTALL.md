@@ -28,8 +28,7 @@ number) is not touched.
 This works both from H96's Android and from this Ubuntu image.
 
 1. Unplug the box's power.
-2. Connect the USB A-to-A cable: one end to the computer, the other to the USB 2.0 port on the back
-   of the box.
+2. Connect the USB A-to-A cable: one end to the computer, the other to the box's **USB 3.0** port.
 3. Push the toothpick gently into the round 3.5 mm audio jack until you feel the button at the end
    click. Keep it pressed.
 4. Plug the power back in and keep pressing for about 3 seconds, then let go.
