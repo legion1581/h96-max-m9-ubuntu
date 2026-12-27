@@ -19,3 +19,4 @@ The firmware image is a bundle of software from many projects, each under its ow
 
 RoboLegion's own parts (the scripts, tools and docs in this repo) are under the
 [MIT License](../LICENSE).
+The cable photo in the install guide is by Matthius, CC BY-SA 4.0.

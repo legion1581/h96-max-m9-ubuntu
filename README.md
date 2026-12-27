@@ -32,7 +32,8 @@ video hardware and NPU all working.
 ## Install
 
 1. [Download](../../releases/latest) and unpack the image.
-2. Connect the box to a computer with a USB A-to-A cable and enter Loader mode.
+2. Connect the box to a computer with a USB A-to-A cable and enter Loader mode, by pressing the
+   button inside the 3.5 mm jack with a toothpick.
 3. Back up Android, then flash the image.
 4. Follow Ubuntu's setup screens on the TV.
 5. Run `sudo apt update && sudo apt upgrade` once, to get the newest Chromium and other fixes.

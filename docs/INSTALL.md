@@ -6,8 +6,8 @@ number) is not touched.
 
 ## What you need
 
-- A **USB A-to-A cable** from the computer to the box's USB OTG port. If the computer doesn't see
-  the box, try the box's other USB port.
+- A **USB A-to-A cable**: the same flat USB-A plug on both ends (photo below).
+- A **toothpick** for the button hidden inside the box's 3.5 mm jack. Wood or plastic, not metal.
 - A USB port **directly on the computer**. USB hubs and front-panel ports often drop the
   connection mid-flash (`error -71` in `dmesg` on Linux).
 - Rockchip's tools:
@@ -16,18 +16,37 @@ number) is not touched.
   - Windows: `RKDevTool` and Rockchip's `DriverAssistant`
 - The image from the [releases](../../../releases), unpacked (see the release notes).
 
-## 1. Enter Loader or Maskrom mode
+<img src="images/usb-a-to-a-cable.jpg" width="420" alt="A black USB cable with a USB-A plug on both ends">
 
-Either mode works for flashing. Maskrom is built into the chip and always answers; Loader mode is
-U-Boot's download mode.
+<sub>USB A-to-A cable. Photo: [Matthius, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cable_USB_r%C3%A9seau_lien_local.png),
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), cropped.</sub>
+
+## 1. Enter Loader mode
+
+### With the cable and a toothpick
+
+This works both from H96's Android and from this Ubuntu image.
+
+1. Unplug the box's power.
+2. Connect the USB A-to-A cable: one end to the computer, the other to the USB 2.0 port on the back
+   of the box.
+3. Push the toothpick gently into the round 3.5 mm audio jack until you feel the button at the end
+   click. Keep it pressed.
+4. Plug the power back in and keep pressing for about 3 seconds, then let go.
+5. Check that the computer sees the box: `sudo rkdeveloptool ld` lists a *Loader* device (USB
+   `2207:350e`). On Windows, `RKDevTool` shows *Found One LOADER Device*.
+
+If nothing shows up, repeat the steps with the box's other USB port, or another port on the computer.
+
+### Without the button
 
 - **From Android** (USB debugging on): `adb reboot loader`.
 - **From this Ubuntu image:** `sudo reboot loader`.
-- **With the button:** unplug the power, hold the reset button inside the AV jack (a toothpick
-  works), plug the power back in, and keep holding for about 3 seconds.
 
-`rkdeveloptool ld` then lists a *Loader* or *Maskrom* device (USB `2207:350e`). From Loader mode,
-`sudo rkdeveloptool rd 3` switches to Maskrom.
+### Loader or Maskrom
+
+The list can also say *Maskrom*, the mode built into the chip itself. Both work for flashing. The
+backup below needs Maskrom; `sudo rkdeveloptool rd 3` switches to it from Loader mode.
 
 ## 2. Back up the Android firmware
 
