@@ -36,7 +36,7 @@ video hardware and NPU all working.
    button inside the 3.5 mm jack with a toothpick.
 3. Back up Android, then flash the image.
 4. Follow Ubuntu's setup screens on the TV.
-5. Run `sudo apt update && sudo apt upgrade` once, to get the newest Chromium and other fixes.
+5. Run `sudo apt update && sudo apt upgrade` once, to get the latest fixes.
 
 Each step is explained in the [install guide](docs/INSTALL.md), including the way back to Android.
 

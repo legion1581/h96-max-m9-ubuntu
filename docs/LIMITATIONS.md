@@ -5,8 +5,7 @@ Back to the [README](../README.md).
 ## Updates
 
 - **Nothing updates by itself.** Run `sudo apt update && sudo apt upgrade` right after setup and now
-  and then after that. The 1.0.14 image ships an older Chromium without the sandbox and with
-  dropped frames on a 4K desktop; the first upgrade replaces it.
+  and then after that.
 - **Our own builds follow later.** Chromium, GStreamer, FFmpeg, mpv, libva, mutter, Totem and the X
   server get security and other fixes only after we rebuild and publish them.
 

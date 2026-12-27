@@ -87,7 +87,7 @@ The first start takes a minute longer: the system partition grows to its full si
 setup screens ask for language, keyboard, time zone, Wi-Fi, and your user name and password. After
 that the GNOME desktop starts.
 
-- Update once: `sudo apt update && sudo apt upgrade`. It brings the newest Chromium and other fixes.
+- Update once: `sudo apt update && sudo apt upgrade`. It brings the latest fixes.
 - `cat /etc/h96max-release` shows the image version.
 - SSH: `ssh <your-user>@<box-ip>` with the password from the setup.
 
